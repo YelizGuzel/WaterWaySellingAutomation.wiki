@@ -1,1 +1,0 @@
-![](https://github.com/YelizGuzel/WaterWaySellingAutomation/blob/master/MusteriKay%C4%B1t.png)
